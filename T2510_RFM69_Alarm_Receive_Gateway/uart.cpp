@@ -34,7 +34,7 @@ bool uart_read_uart(void)
         }
         avail = true;
         #ifdef DEBUG_PRINT
-        Serial.println("rx is available: ");
+        Serial.print("rx is available: ");
         Serial.println(uart.rx.msg.str);
         #endif        
     } 

@@ -36,7 +36,8 @@ void setup() {
 
 void loop() {
   // put your main code here, to run repeatedly:
-  Serial.println("<G1H0:4>");
-  uart_read_uart();
-  delay(5000);
+  if (uart_read_uart()){
+      Serial.println("<G1H0:4>");
+      delay(5000);
+  }
 }
